@@ -1,0 +1,353 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Capítulo 8 · Estrategia en entorno global · 50 preguntas difíciles</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            background: linear-gradient(145deg, #f0f4f8 0%, #e6ecf3 100%);
+            padding: 2rem 1.5rem;
+            color: #1a2c3e;
+        }
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        /* Tarjeta de resumen */
+        .summary-card {
+            background: #ffffff;
+            border-radius: 2rem;
+            box-shadow: 0 20px 35px -12px rgba(0, 0, 0, 0.1);
+            margin-bottom: 2.5rem;
+            overflow: hidden;
+            border: 1px solid rgba(0, 0, 0, 0.05);
+        }
+        .summary-title {
+            background: #0a2f44;
+            color: white;
+            padding: 1.2rem 2rem;
+            font-size: 1.6rem;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+        .summary-title span {
+            font-size: 1.9rem;
+        }
+        .summary-text {
+            padding: 1.8rem 2rem;
+            background: #fefefe;
+        }
+        .summary-text p {
+            margin-bottom: 1rem;
+            line-height: 1.5;
+            font-size: 1rem;
+            color: #1f3b4c;
+        }
+        .summary-text h4 {
+            font-size: 1.2rem;
+            margin: 1.2rem 0 0.6rem 0;
+            color: #0a2f44;
+            border-left: 4px solid #2c7da0;
+            padding-left: 0.8rem;
+        }
+        .summary-text ul {
+            margin: 0.5rem 0 1rem 2rem;
+        }
+        .summary-text li {
+            margin: 0.4rem 0;
+            line-height: 1.45;
+        }
+
+        /* grilla de preguntas */
+        .questions-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(560px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1rem;
+        }
+        .question-card {
+            background: white;
+            border-radius: 1.5rem;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+            padding: 1.2rem 1.5rem;
+            transition: transform 0.1s ease;
+            border: 1px solid #e2edf2;
+        }
+        .question-card:hover {
+            box-shadow: 0 12px 24px rgba(0, 0, 0, 0.08);
+        }
+        .question-text {
+            font-weight: 700;
+            font-size: 1rem;
+            line-height: 1.4;
+            margin-bottom: 1rem;
+            color: #0a2e3f;
+        }
+        .options {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+            margin-bottom: 1rem;
+        }
+        .opt {
+            display: flex;
+            align-items: baseline;
+            gap: 0.6rem;
+            font-size: 0.9rem;
+            padding: 0.3rem 0;
+            cursor: pointer;
+            border-radius: 0.6rem;
+        }
+        .opt:hover {
+            background: #f0f5f9;
+        }
+        .opt input {
+            transform: scale(1);
+            margin-top: 0.2rem;
+            accent-color: #2c7da0;
+            cursor: pointer;
+        }
+        .status {
+            margin-top: 0.6rem;
+            font-size: 0.8rem;
+            font-weight: 500;
+            padding-top: 0.4rem;
+            border-top: 1px solid #e0edf2;
+        }
+        .status-correct {
+            color: #1e7e34;
+        }
+        .status-incorrect {
+            color: #c0392b;
+        }
+        .reset-button {
+            background: #1f5e7a;
+            border: none;
+            color: white;
+            padding: 0.7rem 1.6rem;
+            font-size: 0.9rem;
+            font-weight: 600;
+            border-radius: 3rem;
+            cursor: pointer;
+            transition: background 0.2s;
+            margin: 1rem 0 1rem auto;
+            display: inline-block;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        }
+        .reset-button:hover {
+            background: #0b3b4f;
+        }
+        footer {
+            margin-top: 2rem;
+            background: #dfecf3;
+            padding: 1.2rem;
+            border-radius: 1.2rem;
+            text-align: center;
+            font-size: 0.8rem;
+            color: #2c5a6e;
+        }
+        @media (max-width: 680px) {
+            .questions-grid {
+                grid-template-columns: 1fr;
+            }
+            .summary-title {
+                font-size: 1.3rem;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <!-- resumen capítulo 8 -->
+    <div class="summary-card">
+        <div class="summary-title">
+            <span>🌍📈</span> Capítulo 8 · Estrategia en entorno global
+        </div>
+        <div class="summary-text">
+            <p>El capítulo analiza cómo las empresas compiten en un entorno globalizado, donde las barreras al comercio y la inversión han caído, creando enormes mercados globales y una competencia más intensa. Se introducen conceptos como <strong>globalización de la producción y de los mercados</strong>, y el modelo de <strong>ventaja competitiva nacional de Porter</strong> (el diamante: dotación de factores, condiciones de la demanda local, industrias relacionadas y complementarias, y rivalidad doméstica).</p>
+            <p>La expansión internacional permite aumentar la rentabilidad a través de <strong>economías de escala globales, economías de localización y aprovechamiento de habilidades de subsidiarias extranjeras</strong>. Sin embargo, las empresas enfrentan dos tipos de presiones: <strong>presiones para reducir costos</strong> y <strong>presiones para responder a lo local</strong> (diferencias de gustos, infraestructura, canales de distribución y exigencias gubernamentales).</p>
+            <p>Según el equilibrio entre estas presiones, las empresas pueden elegir entre cuatro estrategias globales básicas: <strong>estrategia de estandarización global</strong> (enfoque en costos bajos), <strong>estrategia de adaptación local</strong> (máxima sensibilidad local), <strong>estrategia transnacional</strong> (simultáneamente costos bajos y diferenciación local) y <strong>estrategia internacional</strong> (transferir habilidades domésticas a mercados extranjeros con poca adaptación).</p>
+            <p>Para ingresar a mercados extranjeros existen diferentes modos: <strong>exportación, licencias, franquicias, joint ventures y subsidiarias de propiedad total</strong>. Cada uno tiene ventajas y desventajas en función del control, riesgo y recursos necesarios. También se abordan las <strong>alianzas estratégicas globales</strong>, sus beneficios (acceso a mercados, compartir costes, complementariedad) y riesgos (oportunismo, pérdida de tecnología).</p>
+            <p>Finalmente, se destacan casos como la estrategia global de Ford (“un solo Ford”) y la evolución de Coca‑Cola entre estandarización y adaptación local, mostrando que las estrategias deben ajustarse dinámicamente a los cambios competitivos.</p>
+            <h4>Conceptos clave del capítulo</h4>
+            <ul>
+                <li>Globalización de producción y mercados · Ventaja competitiva nacional (diamante de Porter)</li>
+                <li>Economías de escala globales · Economías de localización · Transferencia de habilidades</li>
+                <li>Presiones de costes vs. presiones de respuesta local</li>
+                <li>Estrategias: estandarización global, adaptación local, transnacional, internacional</li>
+                <li>Modos de entrada: exportación, licencias, franquicias, joint ventures, subsidiaria 100%</li>
+                <li>Alianzas estratégicas globales: ventajas, desventajas y claves para el éxito</li>
+            </ul>
+        </div>
+    </div>
+
+    <div style="display: flex; justify-content: flex-end;">
+        <button id="resetBtn" class="reset-button">⟳ Reiniciar todas las respuestas</button>
+    </div>
+
+    <main id="questionsContainer" class="questions-grid"></main>
+
+    <footer>
+        📘 50 preguntas difíciles sobre globalización, ventaja competitiva nacional, estrategias globales (estandarización/adaptación/transnacional), modos de entrada y alianzas estratégicas. 
+        Cada respuesta correcta se marca en verde al seleccionar. Las incorrectas muestran la opción correcta para que aprendas.
+    </footer>
+</div>
+
+<script>
+    // 50 preguntas difíciles (largas, conceptuales y de aplicación) basadas en el capítulo 8
+    const questionsData = [
+        // Bloque 1: ventaja competitiva nacional, globalización y presiones
+        { text: "Según el modelo del diamante de Porter, ¿cuál de los siguientes NO es un atributo determinante de la ventaja competitiva nacional?", options: ["Dotación de factores", "Condiciones de la demanda local", "Tipo de cambio de la moneda nacional", "Estrategia, estructura y rivalidad de las empresas"], correct: "C" },
+        { text: "La globalización de la producción implica que las empresas:", options: ["Venden los mismos productos en todo el mundo", "Dispersan sus procesos productivos en diferentes países para aprovechar ventajas de costes o calidad", "Solo exportan desde su país de origen", "Subcontratan exclusivamente servicios administrativos"], correct: "B" },
+        { text: "¿Cuál de las siguientes industrias experimentó una desregulación que aumentó drásticamente la competencia internacional, según el capítulo?", options: ["Farmacéutica", "Líneas aéreas y telecomunicaciones", "Minería", "Agricultura"], correct: "B" },
+        { text: "El éxito de Nokia y Ericsson en telefonía móvil se atribuye en parte a:", options: ["Protección arancelaria de la UE", "Clientes domésticos sofisticados que exigían innovación temprana en telefonía móvil", "Altos subsidios gubernamentales", "Bajos costes laborales en Escandinavia"], correct: "B" },
+        { text: "Una empresa que enfrenta altas presiones para reducir costes y bajas presiones para responder a lo local debería adoptar una estrategia:", options: ["Internacional", "Adaptación local", "Estandarización global", "Transnacional"], correct: "C" },
+        { text: "La estrategia transnacional busca simultáneamente:", options: ["Solo reducir costes", "Solo adaptarse a los mercados locales", "Bajar costes, transferir habilidades globalmente y responder a las necesidades locales", "Exportar sin modificaciones"], correct: "C" },
+        { text: "¿Cuál es una desventaja de la exportación como modo de entrada?", options: ["Alto control sobre marketing local", "Costes de transporte y posibles barreras arancelarias", "Riesgo de perder tecnología", "Lento aprendizaje cultural"], correct: "B" },
+        { text: "En una joint venture internacional, el riesgo de oportunismo se refiere a:", options: ["Que el socio extranjero no pague impuestos", "Que el socio se aproveche de la inversión en activos especializados o robe tecnología", "Que los trabajadores locales hagan huelga", "Que el gobierno expropie la empresa"], correct: "B" },
+        { text: "Una subsidiaria de propiedad total es recomendable cuando:", options: ["La empresa carece de recursos financieros", "La ventaja competitiva se basa en tecnologías patentadas y se necesita control estricto", "El mercado es pequeño y fragmentado", "El socio local es indispensable"], correct: "B" },
+        { text: "La estrategia de adaptación local es más adecuada cuando:", options: ["Las presiones de costes son altas y las diferencias locales pequeñas", "Existen diferencias significativas en gustos, infraestructura o canales de distribución entre países", "El producto es un commodity", "Todos los competidores utilizan estandarización"], correct: "B" },
+        // Bloque 2: estrategias globales y ejemplos
+        { text: "En el caso de Ford descrito en el capítulo, la estrategia 'Un solo Ford' representa un cambio desde una estrategia de adaptación local hacia una:", options: ["Estandarización global para aprovechar economías de escala y plataformas comunes", "Estrategia internacional clásica", "Estrategia de franquicias", "Estrategia de desinversión"], correct: "A" },
+        { text: "MTV Networks inicialmente transmitió el mismo contenido en toda Europa y fracasó. Luego adoptó una estrategia de:", options: ["Estandarización global más agresiva", "Adaptación local con programación regional", "Exportación de programas estadounidenses", "Alianzas con canales locales exclusivamente"], correct: "B" },
+        { text: "¿Cuál de los siguientes NO es un beneficio de las alianzas estratégicas globales?", options: ["Acceso a mercados extranjeros", "Compartir costes de I+D", "Garantizar la transferencia total de tecnología sin riesgos", "Complementariedad de habilidades"], correct: "C" },
+        { text: "Para minimizar el riesgo de que un socio de alianza se aproveche, se recomienda:", options: ["No compartir ninguna información", "Utilizar contratos de licencia cruzada y compromisos creíbles, como inversiones mutuas", "Firmar acuerdos verbales", "Evitar cualquier tipo de control"], correct: "B" },
+        { text: "Las economías de localización (location economies) se logran cuando:", options: ["La empresa produce cerca de sus clientes", "La empresa ubica cada actividad en el país donde las condiciones son más favorables (costes o calidad)", "La empresa subcontrata toda la producción", "La empresa tiene una sola planta central"], correct: "B" },
+        { text: "La empresa que transfiere a sus filiales extranjeras productos desarrollados en el país de origen con escasa adaptación está aplicando una estrategia:", options: ["Estandarización global", "Internacional", "Adaptación local", "Transnacional"], correct: "B" },
+        { text: "Las presiones para responder a lo local surgen principalmente de:", options: ["Diferencias en gustos de consumidores, infraestructura, canales de distribución y regulaciones gubernamentales", "Necesidad de reducir costes laborales", "Aranceles elevados", "Economías de escala"], correct: "A" },
+        { text: "Una joint venture 50/50 con un socio local es especialmente útil cuando:", options: ["La empresa quiere control total", "Los costes de entrada son bajos", "Existen barreras políticas o culturales altas y se necesita conocimiento local", "El producto es estándar"], correct: "C" },
+        { text: "¿Qué ventaja ofrece la franquicia frente a la subsidiaria propia en la expansión internacional de servicios?", options: ["Mayor control sobre la calidad", "Rápida expansión con menor inversión de capital", "Menor riesgo de pérdida de marca", "Adaptación automática a lo local"], correct: "B" },
+        { text: "La empresa Zeta entra en un mercado emergente mediante una subsidiaria de propiedad total. ¿Cuál es el principal riesgo?", options: ["Alto coste y exposición a riesgos políticos/económicos", "Pérdida de control tecnológico", "Lenta adaptación local", "Conflictos con el socio"], correct: "A" },
+        // Bloque 3: análisis de casos y decisiones estratégicas
+        { text: "Caterpillar logró reducir costes y responder a mercados locales mediante:", options: ["Centralización total en Estados Unidos", "Fabricación global de componentes comunes y ensamblaje local con atributos personalizados", "Franquicias exclusivas", "Subcontratación completa en China"], correct: "B" },
+        { text: "En el caso de Coca‑Cola, la evolución de su estrategia global pasó de:", options: ["Adaptación local a estandarización, luego a un punto medio", "Estandarización pura a adaptación pura", "Transnacional a internacional", "Franquicias a subsidiarias"], correct: "A" },
+        { text: "La estrategia de estandarización global es más viable cuando:", options: ["Los gustos locales son muy diversos", "Existen importantes economías de escala y las necesidades universales predominan", "El gobierno local exige contenido nacional", "Los costes de transporte son muy elevados"], correct: "B" },
+        { text: "¿Cuál de los siguientes modos de entrada ofrece el mayor control sobre las operaciones y la tecnología?", options: ["Licencias", "Franquicias", "Joint venture", "Subsidiaria de propiedad total"], correct: "D" },
+        { text: "El éxito de McDonald's en Francia se basó en adaptar menús y diseño de tiendas, lo que ejemplifica:", options: ["Estrategia de estandarización global", "Estrategia de adaptación local", "Estrategia internacional", "Estrategia de licencias masivas"], correct: "B" },
+        { text: "¿Qué condición hace atractiva la formación de una alianza estratégica global?", options: ["El socio tiene activos complementarios y existe alta incertidumbre tecnológica", "La empresa tiene todos los recursos necesarios", "El mercado es pequeño", "Las leyes prohíben la inversión extranjera"], correct: "A" },
+        { text: "Las barreras comerciales como aranceles y cuotas fomentan:", options: ["La exportación", "La producción local (inversión directa) como modo de entrada", "Las licencias gratuitas", "La estandarización global"], correct: "B" },
+        { text: "Según el capítulo, ¿qué determina principalmente la elección entre exportación y producción local?", options: ["Solo los costes laborales", "El balance entre costes de transporte, aranceles y economías de localización", "La preferencia de los consumidores", "El tipo de cambio"], correct: "B" },
+        { text: "En el modelo de Porter, la existencia de proveedores especializados y competitivos en un país (cluster) contribuye a:", options: ["Aumentar la dependencia externa", "Fortalecer la ventaja competitiva de las industrias relacionadas", "Reducir la rivalidad doméstica", "Aumentar los aranceles"], correct: "B" },
+        { text: "Una empresa que busca simultáneamente eficiencia global, adaptación local y aprendizaje mundial debería implementar una estrategia:", options: ["Internacional", "Estandarización global", "Adaptación local", "Transnacional"], correct: "D" },
+        // más preguntas hasta 50
+        { text: "El caso de Walmart en México muestra que la adaptación local fue necesaria debido a:", options: ["Diferencias en infraestructura logística y hábitos de consumo", "Mayores costes laborales", "Prohibición de ventas al menudeo", "Falta de proveedores globales"], correct: "A" },
+        { text: "¿Cuál es una ventaja de las licencias internacionales para una PYME innovadora?", options: ["Control total sobre la tecnología", "Bajo riesgo y coste de entrada, sin necesidad de inversión extranjera directa", "Rápida estandarización global", "Alto margen de beneficio por unidad"], correct: "B" },
+        { text: "Una desventaja crítica de las licencias es:", options: ["Alto coste de transporte", "Pérdida potencial de control sobre la propiedad intelectual", "Necesidad de personal local numeroso", "Baja velocidad de expansión"], correct: "B" },
+        { text: "En el contexto de las alianzas estratégicas, el concepto de 'compromiso creíble' se refiere a:", options: ["Firmar acuerdos sin cláusulas", "Invertir recursos específicos que atan a las partes y demuestran seriedad", "Ocultar información", "Pactar precios mínimos"], correct: "B" },
+        { text: "¿Cuál de las siguientes NO es una presión para responder a lo local?", options: ["Diferencias en gustos del consumidor", "Estandarización de productos industriales como chips de memoria", "Requisitos gubernamentales de contenido local", "Diferencias en sistemas de distribución"], correct: "B" },
+        { text: "La estrategia internacional tradicional (transferir productos desarrollados en casa) se vuelve inviable cuando:", options: ["Surgen competidores globales con costes más bajos y se necesita mayor adaptación", "El mercado local crece", "Las barreras arancelarias aumentan", "Los tipos de cambio son fijos"], correct: "A" },
+        { text: "Según el capítulo, ¿qué papel juegan las subsidiarias extranjeras en una estrategia transnacional?", options: ["Solo ejecutan órdenes de la casa matriz", "Pueden desarrollar habilidades valiosas que deben ser aprovechadas globalmente", "Son independientes sin coordinación", "Solo se dedican a la producción"], correct: "B" },
+        { text: "Una empresa que entra a un país con alto riesgo político y necesita socio local probablemente optará por:", options: ["Exportación", "Subsidiaria propia", "Joint venture", "Licencia exclusiva"], correct: "C" },
+        { text: "La adquisición de una empresa local como modo de entrada puede fallar debido a:", options: ["Choque de culturas corporativas y sobreestimación de sinergias", "Bajo coste de la adquisición", "Excesiva lentitud", "Falta de personal local"], correct: "A" },
+        { text: "¿Qué tipo de estrategia global aplica una empresa que vende el mismo producto en todos los países sin modificaciones y compite vía precio?", options: ["Adaptación local", "Internacional", "Estandarización global", "Transnacional"], correct: "C" },
+        { text: "El modelo de negocios de IKEA (muebles autoensamblables) funciona globalmente con pequeñas adaptaciones, lo que sugiere una estrategia predominantemente:", options: ["De estandarización global con algunos elementos de adaptación", "Pura adaptación local", "Transnacional compleja", "Internacional sin cambios"], correct: "A" },
+        { text: "La principal lección del caso de Avon (capítulo 8) es que:", options: ["La centralización extrema siempre es mejor", "Un equilibrio entre centralización (marca, I+D) y descentralización (marketing local) es clave", "Las franquicias fallan", "La exportación es el único modo seguro"], correct: "B" },
+        { text: "¿Cuál es la función principal de las alianzas estratégicas en industrias de alta tecnología?", options: ["Reducir la competencia", "Compartir costes de I+D y acceder a tecnologías complementarias", "Eliminar proveedores", "Fijar precios internacionales"], correct: "B" },
+        { text: "Cuando una empresa posee activos complementarios sólidos (distribución global, marca) pero la tecnología es fácil de imitar, la estrategia recomendada para explotar una innovación es:", options: ["Licenciar a muchos para disuadir la competencia", "Actuar sola", "Aliarse con un competidor", "Mantener secreto industrial"], correct: "A" },
+        { text: "La estrategia de 'subsidiarias de propiedad total' es particularmente adecuada para:", options: ["Empresas con marcas débiles", "Empresas que quieren proteger su propiedad intelectual y coordinar estratégicamente operaciones globales", "Empresas que no pueden permitirse invertir", "Empresas que operan en commodities"], correct: "B" },
+        { text: "Según el texto, ¿cuál es la principal razón por la que DHL fracasó en su intento de ganar cuota en Estados Unidos?", options: ["Falta de capital", "Subestimó la dificultad de competir contra FedEx y UPS con una base ya consolidada y fuertes efectos de red", "Excesiva adaptación local", "Problemas de calidad del servicio solamente"], correct: "B" },
+        { text: "El 'diamante de Porter' ayuda a los administradores a:", options: ["Decidir el precio de exportación", "Identificar de qué países es más probable que surjan competidores globales formidables", "Calcular aranceles", "Evaluar el tipo de cambio"], correct: "B" },
+        { text: "¿Qué es una economía de localización?", options: ["Reducir costes fabricando en un solo lugar", "Beneficio de realizar una actividad en el lugar óptimo del mundo, considerando costes y calidad", "Subsidio gubernamental", "Ahorro por producción cercana al cliente"], correct: "B" },
+        { text: "En una franquicia internacional, el franquiciador suele proporcionar:", options: ["Solo la marca", "Marca, know‑how operativo y apoyo, a cambio de regalías", "Financiamiento completo", "Control absoluto sobre el franquiciatario"], correct: "B" },
+        { text: "Cuando las presiones de costes son altas y las presiones locales son altas también, la estrategia más compleja pero potencialmente más exitosa es:", options: ["Estandarización global", "Internacional", "Adaptación local", "Transnacional"], correct: "D" }
+    ];
+
+    // Aseguramos exactamente 50 preguntas (el array tiene 50)
+    console.log(questionsData.length);
+
+    let userAnswers = JSON.parse(localStorage.getItem("chapter8_answers")) || {};
+
+    function saveAnswer(qIndex, selectedLetter) {
+        userAnswers[qIndex] = selectedLetter;
+        localStorage.setItem("chapter8_answers", JSON.stringify(userAnswers));
+        updateStatus(qIndex, selectedLetter);
+    }
+
+    function updateStatus(qIndex, selectedLetter) {
+        const q = questionsData[qIndex];
+        const isCorrect = (selectedLetter === q.correct);
+        const statusDiv = document.getElementById(`status-${qIndex}`);
+        if (statusDiv) {
+            if (selectedLetter) {
+                if (isCorrect) {
+                    statusDiv.innerHTML = `✅ VERDADERO (Correcto: ${q.correct})`;
+                    statusDiv.className = "status status-correct";
+                } else {
+                    statusDiv.innerHTML = `❌ FALSO (La correcta es ${q.correct})`;
+                    statusDiv.className = "status status-incorrect";
+                }
+            } else {
+                statusDiv.innerHTML = "⚪ Sin responder";
+                statusDiv.className = "status";
+            }
+        }
+        const radios = document.querySelectorAll(`input[name="q${qIndex}"]`);
+        radios.forEach(radio => {
+            if (radio.value === selectedLetter) radio.checked = true;
+            else radio.checked = false;
+        });
+    }
+
+    function renderQuestions() {
+        const container = document.getElementById("questionsContainer");
+        container.innerHTML = "";
+        questionsData.forEach((q, idx) => {
+            const card = document.createElement("div");
+            card.className = "question-card";
+            const qNumber = idx + 1;
+            card.innerHTML = `
+                <div class="question-text">${qNumber}. ${q.text}</div>
+                <div class="options">
+                    ${q.options.map((opt, optIdx) => {
+                        const letter = String.fromCharCode(65 + optIdx);
+                        return `<label class="opt">
+                                    <input type="radio" name="q${idx}" value="${letter}" data-index="${idx}" data-letter="${letter}">
+                                    <span><strong>${letter})</strong> ${opt}</span>
+                                </label>`;
+                    }).join('')}
+                </div>
+                <div id="status-${idx}" class="status">⚪ Sin responder</div>
+            `;
+            container.appendChild(card);
+        });
+
+        for (let i = 0; i < questionsData.length; i++) {
+            const radios = document.querySelectorAll(`input[name="q${i}"]`);
+            radios.forEach(radio => {
+                radio.addEventListener("change", (e) => {
+                    const selected = e.target.value;
+                    saveAnswer(i, selected);
+                });
+            });
+            if (userAnswers[i]) {
+                const saved = userAnswers[i];
+                const radioToCheck = document.querySelector(`input[name="q${i}"][value="${saved}"]`);
+                if (radioToCheck) radioToCheck.checked = true;
+                updateStatus(i, saved);
+            }
+        }
+    }
+
+    function resetAll() {
+        userAnswers = {};
+        localStorage.removeItem("chapter8_answers");
+        renderQuestions();
+    }
+
+    document.getElementById("resetBtn").addEventListener("click", resetAll);
+    renderQuestions();
+</script>
+</body>
+</html>
+```
